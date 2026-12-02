@@ -1,6 +1,6 @@
 # Liquid glass cursor
 
-A standalone version of the glass lens from the Tide design on [leandre.win](https://leandre.win). It magnifies the artwork under the pointer and separates rose and violet along the curved edge.
+A glass lens that magnifies the artwork under the pointer and separates rose and violet along the curved edge.
 
 Download the repository, unzip it, and open `index.html` in a browser. Move the mouse, drag on a touch screen, or focus the artwork with Tab and use the arrow keys.
 
